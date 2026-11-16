@@ -410,6 +410,34 @@
     .hero-step strong { display: block; color: var(--ink); margin-bottom: .2rem; font-size: .9rem; }
     .lang button { padding: .4rem .5rem; font-size: .72rem; }
   
+    section.project-video {
+      padding: 2.25rem 0 2.5rem;
+      border-top: 1px solid var(--border);
+    }
+    section.project-video h2 {
+      font-family: var(--font); font-weight: 500;
+      font-size: clamp(1.35rem, 2.5vw, 1.8rem);
+      margin: .45rem 0 1rem; letter-spacing: -.02em;
+    }
+    .project-video video {
+      display: block;
+      width: 100%;
+      max-width: 40rem;
+      height: auto;
+      aspect-ratio: 16 / 9;
+      background: #1c1a16;
+      border-radius: .85rem;
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow);
+    }
+    .video-langs {
+      margin: .75rem 0 0;
+      font-size: .85rem;
+      color: var(--muted);
+      max-width: 40rem;
+    }
+    .video-langs a { color: var(--olive); }
+
     /* English-only: no i18n hide rules needed */
   </style>
 </head>
@@ -490,6 +518,24 @@
       </section>
     </main>
   </div>
+
+
+  <section class="project-video" id="video" aria-labelledby="video-h">
+    <div class="wrap">
+      <h2 id="video-h"><span data-i18n="video_h">Project video</span></h2>
+      <video id="project-video" controls preload="none" playsinline poster="videos/FoodAllo_EN.jpg">
+        <source src="videos/FoodAllo_EN.mp4" type="video/mp4" />
+      </video>
+      <p class="video-langs">
+        <a href="videos/FoodAllo_DE.mp4">Deutsch</a>
+        · <a href="videos/FoodAllo_EN.mp4">English</a>
+        · <a href="videos/FoodAllo_FR.mp4">Français</a>
+        · <a href="videos/FoodAllo_AR.mp4">العربية</a>
+        · <a href="videos/FoodAllo_ZH.mp4">中文</a>
+        · <a href="videos/FoodAllo_HI.mp4">हिन्दी</a>
+      </p>
+    </div>
+  </section>
 
   <section class="why" id="how"><span id="warum" hidden></span>
     <div class="wrap">
@@ -702,7 +748,8 @@
     "org_p": "FoodAllo offers pilot support, implementation, training and operation for municipalities, authorities and relief organisations.",
     "org_contact": "Contact:",
     "status_line": "Status · 2026-10-05: Public open concept and rule walkthrough. Concept documented; professional implementation available on request. No live nationwide service claimed.",
-    "nav_org": "For organisations"
+    "nav_org": "For organisations",
+    "video_h": "Project video"
   },
   "de": {
     "banner": "FoodAllo · Faire Zuteilung von Lebensmitteln und Bedarfsgütern · Gemeinwohl",
@@ -787,7 +834,8 @@
     "org_p": "FoodAllo bietet Pilotbegleitung, Umsetzung, Schulung und Betrieb für Kommunen, Behörden und Hilfsorganisationen.",
     "org_contact": "Kontakt:",
     "status_line": "Stand · 2026-10-05: Öffentliches offenes Konzept und Regel-Walkthrough. Konzept dokumentiert; professionelle Umsetzung auf Anfrage. Kein bundesweiter Live-Dienst behauptet.",
-    "nav_org": "Für Organisationen"
+    "nav_org": "Für Organisationen",
+    "video_h": "Projektvorstellung im Video"
   },
   "fr": {
     "banner": "FoodAllo · Répartition équitable des denrées et biens essentiels · Bien commun",
@@ -872,7 +920,8 @@
     "org_p": "FoodAllo propose accompagnement de pilote, mise en œuvre, formation et exploitation pour communes, autorités et organisations de secours.",
     "org_contact": "Contact :",
     "status_line": "État · 2026-10-05 : Concept ouvert public et parcours de règles. Concept documenté ; mise en œuvre professionnelle sur demande. Aucun service national en production n’est revendiqué.",
-    "nav_org": "Pour les organisations"
+    "nav_org": "Pour les organisations",
+    "video_h": "Présentation vidéo"
   },
   "es": {
     "banner": "FoodAllo · Asignación justa de alimentos y bienes esenciales · Bien común",
@@ -957,7 +1006,8 @@
     "org_p": "FoodAllo ofrece apoyo a pilotos, implementación, formación y operación para municipios, autoridades y organizaciones de ayuda.",
     "org_contact": "Contacto:",
     "status_line": "Estado · 2026-10-05: Concepto abierto público y recorrido de reglas. Concepto documentado; implementación profesional bajo petición. No se reivindica un servicio nacional en producción.",
-    "nav_org": "Para organizaciones"
+    "nav_org": "Para organizaciones",
+    "video_h": "Vídeo de presentación"
   },
   "uk": {
     "banner": "FoodAllo · Справедливий розподіл їжі та товарів першої потреби · Суспільне благо",
@@ -1042,7 +1092,8 @@
     "org_p": "FoodAllo пропонує супровід пілотів, впровадження, навчання та експлуатацію для муніципалітетів, органів влади та організацій допомоги.",
     "org_contact": "Контакт:",
     "status_line": "Статус · 2026-10-05: Публічна відкрита концепція та проходження правил. Концепцію задокументовано; професійне впровадження — за запитом. Загальнонаціональну живу службу не заявлено.",
-    "nav_org": "Для організацій"
+    "nav_org": "Для організацій",
+    "video_h": "Відео про проєкт"
   }
 };
   var cur = "en";
@@ -1068,6 +1119,20 @@
     document.querySelectorAll("[data-lang-btn]").forEach(function (b) {
       b.setAttribute("aria-pressed", b.getAttribute("data-lang-btn") === cur ? "true" : "false");
     });
+    var videoMap = { de: "DE", en: "EN", fr: "FR", es: "EN", uk: "EN" };
+    var vcode = videoMap[cur] || "EN";
+    var v = document.getElementById("project-video");
+    if (v) {
+      var nextSrc = "videos/FoodAllo_" + vcode + ".mp4";
+      var nextPoster = "videos/FoodAllo_" + vcode + ".jpg";
+      var srcEl = v.querySelector("source");
+      var curSrc = srcEl ? srcEl.getAttribute("src") : "";
+      v.setAttribute("poster", nextPoster);
+      if (curSrc !== nextSrc) {
+        if (srcEl) srcEl.setAttribute("src", nextSrc);
+        v.load();
+      }
+    }
   }
   document.querySelectorAll("[data-lang-btn]").forEach(function (b) {
     b.addEventListener("click", function () {
