@@ -1,7 +1,7 @@
 # Öffentliche Regeltafel — FoodAllo (eine Seite)
 
 **Projekt-first · Deutsch · Gemeinwohl · Stand 4.9.2026**  
-**Status:** Diskussionsstand / Pilotskizze — **keine** Beauftragung, **keine** gesetzlichen Caps  
+**Status:** Diskussionsstand / Konzeptskizze — **keine** Beauftragung, **keine** gesetzlichen Caps  
 **Ableitung:** `Allokationsregeln_v1.md` · Gast-Demo `landing-mock/demo.html` · Spec Hero+Gast-Demo  
 **Pause:** kein Mail, kein Klarname, keine neuen öffentlichen Posts ohne Desk
 
@@ -69,4 +69,4 @@ Vertiefung: `Allokationsregeln_v1.md`
 
 ---
 
-*FoodAllo · Gemeinwohl-Konzept · Leipzig-Pilotskizze · Free only*
+*FoodAllo · Gemeinwohl-Konzept · Konzeptskizze · Diskussionsstand*
