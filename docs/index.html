@@ -437,6 +437,19 @@
     }
     .video-langs a { color: var(--olive); }
 
+
+    /* System section (draft 2026-11-20) */
+    section.system { padding: 2.75rem 0 2.5rem; border-top: 1px solid var(--border); }
+    section.system h2 { font-family: var(--font); font-weight: 500; font-size: clamp(1.5rem, 3vw, 2.1rem); margin: .55rem 0 0; letter-spacing: -.02em; max-width: 52rem; }
+    section.system .lead { font-size: 1rem; max-width: 42rem; }
+    .sys-steps { list-style: none; padding: 0; margin: 1.5rem 0 0; display: grid; gap: .65rem; counter-reset: sy; }
+    @media (min-width: 720px) { .sys-steps { grid-template-columns: repeat(5, 1fr); } }
+    .sys-steps li { counter-increment: sy; position: relative; background: var(--card); border: 1px solid var(--border); border-radius: .75rem; padding: .85rem .9rem .9rem 2.7rem; box-shadow: var(--shadow); font-size: .86rem; color: var(--ink-soft); }
+    .sys-steps li::before { content: counter(sy); position: absolute; left: .7rem; top: .8rem; width: 1.45rem; height: 1.45rem; border-radius: 999px; background: var(--olive); color: #f4f7ec; font-size: .75rem; font-weight: 700; display: flex; align-items: center; justify-content: center; }
+    .sys-steps strong { display: block; color: var(--ink); margin-bottom: .2rem; font-size: .9rem; }
+    .sys-rule { margin: 1.25rem 0 0; padding: .85rem 1.05rem; border-left: 4px solid var(--primary); background: var(--card); border-radius: .5rem; max-width: 42rem; box-shadow: var(--shadow); }
+    .sys-rule strong { display: block; font-size: .72rem; letter-spacing: .14em; text-transform: uppercase; color: var(--olive); margin-bottom: .2rem; }
+    .sys-foot { display: flex; flex-wrap: wrap; gap: .75rem 1.25rem; align-items: center; margin-top: 1.25rem; }
     /* English-only: no i18n hide rules needed */
   </style>
 </head>
@@ -449,6 +462,7 @@
       </a>
       <div class="nav">
         <a class="ghost" href="#how"><span data-i18n="nav_why">How it works</span></a>
+        <a class="ghost" href="#system"><span data-i18n="nav_sys">The system</span></a>
         <a class="ghost" href="demo.html?preset=markt"><span data-i18n="nav_demo">Try FoodAllo</span></a>
         <a class="ghost" href="analog.html"><span data-i18n="nav_analog">No smartphone</span></a>
         <a class="ghost" href="for-responders.html"><span data-i18n="nav_resp">For responders</span></a>
@@ -517,6 +531,26 @@
       </section>
     </main>
   </div>
+
+  <section class="system" id="system" aria-labelledby="system-h2">
+    <div class="wrap">
+      <p class="kicker"><span data-i18n="sys_kicker">The system</span></p>
+      <h2 id="system-h2"><span data-i18n="sys_h2">One rule — on the phone, at the shop counter, on paper</span></h2>
+      <p class="lead"><span data-i18n="sys_lead">FoodAllo is planned as one system with three parts: a Customer App for residents, a Retail App for shops and pharmacies, and a Desktop version for the municipality and higher levels.</span></p>
+      <ol class="sys-steps">
+        <li><strong data-i18n="sys1t">Register</strong><span data-i18n="sys1b">Residents register in the Customer App or at the counter of the local registration office.</span></li>
+        <li><strong data-i18n="sys2t">Confirm</strong><span data-i18n="sys2b">The registration office confirms the person and issues a household voucher or a paper card.</span></li>
+        <li><strong data-i18n="sys3t">Hand out</strong><span data-i18n="sys3b">Shops hand out goods against the voucher or card and report their stock in the Retail App.</span></li>
+        <li><strong data-i18n="sys4t">One data format</strong><span data-i18n="sys4b">All three parts use one shared data format. The Desktop version shows the stock and distribution overview.</span></li>
+        <li><strong data-i18n="sys5t">Paper as fallback</strong><span data-i18n="sys5b">Without a phone, power or network, the same rule works with printed paper cards.</span></li>
+      </ol>
+      <p class="sys-rule"><strong data-i18n="sys_rule_h">The core rule</strong><span data-i18n="sys_rule">Allocated = the smallest of need, base quota and remaining stock.</span></p>
+      <div class="sys-foot">
+        <a class="btn btn-secondary" href="https://foodallo.github.io/foodallo-beta-system/"><span data-i18n="sys_link">FoodAllo – Beta System: the three apps</span> →</a>
+        <span class="fine" data-i18n="sys_status">Demonstration with fictional data, not in use by any authority.</span>
+      </div>
+    </div>
+  </section>
 
 
   <section class="project-video" id="video" aria-labelledby="video-h">
@@ -647,6 +681,7 @@
           · <a href="for-responders.html" data-i18n="nav_resp">For responders</a>
           · <a href="for-authorities.html" data-i18n="nav_auth">For authorities</a>
           · <a href="analog.html" data-i18n="nav_analog">No smartphone</a>
+          · <a href="https://foodallo.github.io/foodallo-beta-system/" data-i18n="footer_sys">FoodAllo – Beta System</a>
           · <a href="eliminationsmaschine.html" data-i18n="nav_elim">Why other paths fail</a>
           · <a href="#organisations" data-i18n="nav_org">For organisations</a>
           · <a href="#about" data-i18n="about_kicker">About</a>
@@ -748,7 +783,26 @@
     "org_contact": "Contact:",
     "status_line": "Status · 2026-10-05: Public open concept and rule walkthrough. Concept documented; professional implementation available on request. No live nationwide service claimed.",
     "nav_org": "For organisations",
-    "video_h": "Project video"
+    "video_h": "Project video",
+    "nav_sys": "The system",
+    "sys_kicker": "The system",
+    "sys_h2": "One rule — on the phone, at the shop counter, on paper",
+    "sys_lead": "FoodAllo is planned as one system with three parts: a Customer App for residents, a Retail App for shops and pharmacies, and a Desktop version for the municipality and higher levels.",
+    "sys1t": "Register",
+    "sys1b": "Residents register in the Customer App or at the counter of the local registration office.",
+    "sys2t": "Confirm",
+    "sys2b": "The registration office confirms the person and issues a household voucher or a paper card.",
+    "sys3t": "Hand out",
+    "sys3b": "Shops hand out goods against the voucher or card and report their stock in the Retail App.",
+    "sys4t": "One data format",
+    "sys4b": "All three parts use one shared data format. The Desktop version shows the stock and distribution overview.",
+    "sys5t": "Paper as fallback",
+    "sys5b": "Without a phone, power or network, the same rule works with printed paper cards.",
+    "sys_rule_h": "The core rule",
+    "sys_rule": "Allocated = the smallest of need, base quota and remaining stock.",
+    "sys_status": "Demonstration with fictional data, not in use by any authority.",
+    "sys_link": "FoodAllo – Beta System: the three apps",
+    "footer_sys": "FoodAllo – Beta System"
   },
   "de": {
     "banner": "FoodAllo · Faire Zuteilung von Lebensmitteln und Bedarfsgütern · Gemeinwohl",
@@ -834,7 +888,26 @@
     "org_contact": "Kontakt:",
     "status_line": "Stand · 2026-10-05: Öffentliches offenes Konzept und Regel-Walkthrough. Konzept dokumentiert; professionelle Umsetzung auf Anfrage. Kein bundesweiter Live-Dienst behauptet.",
     "nav_org": "Für Organisationen",
-    "video_h": "Projektvorstellung im Video"
+    "video_h": "Projektvorstellung im Video",
+    "nav_sys": "Das System",
+    "sys_kicker": "Das System",
+    "sys_h2": "Eine Regel – auf dem Handy, an der Ladenkasse, auf Papier",
+    "sys_lead": "FoodAllo ist als ein System aus drei Teilen geplant: Customer App für Bürgerinnen und Bürger, Retail App für Geschäfte und Apotheken, Desktopversion für die Kommune und die höheren Ebenen.",
+    "sys1t": "Anmelden",
+    "sys1b": "Bürgerinnen und Bürger melden sich in der Customer App oder am Schalter der Meldebehörde an.",
+    "sys2t": "Bestätigen",
+    "sys2b": "Die Meldebehörde bestätigt die Person und stellt einen Haushaltsgutschein oder eine Papierkarte aus.",
+    "sys3t": "Ausgeben",
+    "sys3b": "Geschäfte geben Ware gegen Gutschein oder Karte aus und melden ihren Bestand in der Retail App.",
+    "sys4t": "Ein Datenformat",
+    "sys4b": "Alle drei Teile nutzen ein gemeinsames Datenformat. Die Desktopversion zeigt die Bestands- und Ausgabeübersicht.",
+    "sys5t": "Papier als Rückfallebene",
+    "sys5b": "Ohne Handy, Strom oder Netz gilt dieselbe Regel mit gedruckten Papierkarten.",
+    "sys_rule_h": "Die Grundregel",
+    "sys_rule": "Zugeteilt wird das Kleinste aus Bedarf, Grundquote und Restbestand.",
+    "sys_status": "Demonstration mit fiktiven Daten, nicht im Einsatz bei einer Behörde.",
+    "sys_link": "FoodAllo – Beta System: die drei Apps",
+    "footer_sys": "FoodAllo – Beta System"
   },
   "fr": {
     "banner": "FoodAllo · Répartition équitable des denrées et biens essentiels · Bien commun",
@@ -920,7 +993,26 @@
     "org_contact": "Contact :",
     "status_line": "État · 2026-10-05 : Concept ouvert public et parcours de règles. Concept documenté ; mise en œuvre professionnelle sur demande. Aucun service national en production n’est revendiqué.",
     "nav_org": "Pour les organisations",
-    "video_h": "Présentation vidéo"
+    "video_h": "Présentation vidéo",
+    "nav_sys": "The system",
+    "sys_kicker": "The system",
+    "sys_h2": "One rule — on the phone, at the shop counter, on paper",
+    "sys_lead": "FoodAllo is planned as one system with three parts: a Customer App for residents, a Retail App for shops and pharmacies, and a Desktop version for the municipality and higher levels.",
+    "sys1t": "Register",
+    "sys1b": "Residents register in the Customer App or at the counter of the local registration office.",
+    "sys2t": "Confirm",
+    "sys2b": "The registration office confirms the person and issues a household voucher or a paper card.",
+    "sys3t": "Hand out",
+    "sys3b": "Shops hand out goods against the voucher or card and report their stock in the Retail App.",
+    "sys4t": "One data format",
+    "sys4b": "All three parts use one shared data format. The Desktop version shows the stock and distribution overview.",
+    "sys5t": "Paper as fallback",
+    "sys5b": "Without a phone, power or network, the same rule works with printed paper cards.",
+    "sys_rule_h": "The core rule",
+    "sys_rule": "Allocated = the smallest of need, base quota and remaining stock.",
+    "sys_status": "Demonstration with fictional data, not in use by any authority.",
+    "sys_link": "FoodAllo – Beta System: the three apps",
+    "footer_sys": "FoodAllo – Beta System"
   },
   "es": {
     "banner": "FoodAllo · Asignación justa de alimentos y bienes esenciales · Bien común",
@@ -1006,7 +1098,26 @@
     "org_contact": "Contacto:",
     "status_line": "Estado · 2026-10-05: Concepto abierto público y recorrido de reglas. Concepto documentado; implementación profesional bajo petición. No se reivindica un servicio nacional en producción.",
     "nav_org": "Para organizaciones",
-    "video_h": "Vídeo de presentación"
+    "video_h": "Vídeo de presentación",
+    "nav_sys": "The system",
+    "sys_kicker": "The system",
+    "sys_h2": "One rule — on the phone, at the shop counter, on paper",
+    "sys_lead": "FoodAllo is planned as one system with three parts: a Customer App for residents, a Retail App for shops and pharmacies, and a Desktop version for the municipality and higher levels.",
+    "sys1t": "Register",
+    "sys1b": "Residents register in the Customer App or at the counter of the local registration office.",
+    "sys2t": "Confirm",
+    "sys2b": "The registration office confirms the person and issues a household voucher or a paper card.",
+    "sys3t": "Hand out",
+    "sys3b": "Shops hand out goods against the voucher or card and report their stock in the Retail App.",
+    "sys4t": "One data format",
+    "sys4b": "All three parts use one shared data format. The Desktop version shows the stock and distribution overview.",
+    "sys5t": "Paper as fallback",
+    "sys5b": "Without a phone, power or network, the same rule works with printed paper cards.",
+    "sys_rule_h": "The core rule",
+    "sys_rule": "Allocated = the smallest of need, base quota and remaining stock.",
+    "sys_status": "Demonstration with fictional data, not in use by any authority.",
+    "sys_link": "FoodAllo – Beta System: the three apps",
+    "footer_sys": "FoodAllo – Beta System"
   },
   "uk": {
     "banner": "FoodAllo · Справедливий розподіл їжі та товарів першої потреби · Суспільне благо",
@@ -1092,7 +1203,26 @@
     "org_contact": "Контакт:",
     "status_line": "Статус · 2026-10-05: Публічна відкрита концепція та проходження правил. Концепцію задокументовано; професійне впровадження — за запитом. Загальнонаціональну живу службу не заявлено.",
     "nav_org": "Для організацій",
-    "video_h": "Відео про проєкт"
+    "video_h": "Відео про проєкт",
+    "nav_sys": "The system",
+    "sys_kicker": "The system",
+    "sys_h2": "One rule — on the phone, at the shop counter, on paper",
+    "sys_lead": "FoodAllo is planned as one system with three parts: a Customer App for residents, a Retail App for shops and pharmacies, and a Desktop version for the municipality and higher levels.",
+    "sys1t": "Register",
+    "sys1b": "Residents register in the Customer App or at the counter of the local registration office.",
+    "sys2t": "Confirm",
+    "sys2b": "The registration office confirms the person and issues a household voucher or a paper card.",
+    "sys3t": "Hand out",
+    "sys3b": "Shops hand out goods against the voucher or card and report their stock in the Retail App.",
+    "sys4t": "One data format",
+    "sys4b": "All three parts use one shared data format. The Desktop version shows the stock and distribution overview.",
+    "sys5t": "Paper as fallback",
+    "sys5b": "Without a phone, power or network, the same rule works with printed paper cards.",
+    "sys_rule_h": "The core rule",
+    "sys_rule": "Allocated = the smallest of need, base quota and remaining stock.",
+    "sys_status": "Demonstration with fictional data, not in use by any authority.",
+    "sys_link": "FoodAllo – Beta System: the three apps",
+    "footer_sys": "FoodAllo – Beta System"
   }
 };
   var cur = "en";
