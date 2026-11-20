@@ -354,8 +354,41 @@
     footer a { color: var(--muted); }
     .legal-box {
       margin-top: 1.25rem; padding: 1rem 1.1rem; border-radius: .65rem;
-      border: 1px dashed var(--border); background: var(--card); max-width: 36rem;
+      border: 1px dashed var(--border); background: var(--card); max-width: 44rem;
       font-size: .8rem; color: var(--ink-soft);
+    }
+    .btn-beta {
+      font-weight: 700;
+      font-size: 1.12rem;
+      height: auto;
+      min-height: 3.15rem;
+      padding: .7rem 1.3rem;
+      line-height: 1.3;
+      border-color: var(--olive);
+      white-space: normal;
+    }
+    .btn-beta:hover { background: var(--paper-deep); }
+    @media (max-width: 520px) {
+      .btn-beta { width: 100%; text-align: center; }
+      .sys-foot { align-items: stretch; }
+    }
+    footer a.footer-sys {
+      font-weight: 700;
+      font-size: 1.05rem;
+      color: var(--ink);
+    }
+    footer a.footer-sys:hover { color: var(--olive-deep); }
+    .legal-box address {
+      font-style: normal;
+      margin: .7rem 0 0;
+      line-height: 1.55;
+      color: var(--ink);
+    }
+    .legal-box .impressum-notes {
+      margin: 1rem 0 0;
+      font-size: .72rem;
+      line-height: 1.5;
+      color: var(--muted);
     }
 
     .faq { padding: 3rem 0; border-top: 1px solid var(--border); }
@@ -546,7 +579,7 @@
       </ol>
       <p class="sys-rule"><strong data-i18n="sys_rule_h">The core rule</strong><span data-i18n="sys_rule">Allocated = the smallest of need, base quota and remaining stock.</span></p>
       <div class="sys-foot">
-        <a class="btn btn-secondary" href="https://foodallo.github.io/foodallo-beta-system/"><span data-i18n="sys_link">FoodAllo – Beta System: the three apps</span> →</a>
+        <a class="btn btn-secondary btn-beta" href="https://foodallo.github.io/foodallo-beta-system/"><span data-i18n="sys_link">FoodAllo – Beta System: the three apps</span> →</a>
         <span class="fine" data-i18n="sys_status">Demonstration with fictional data, not in use by any authority.</span>
       </div>
     </div>
@@ -681,7 +714,7 @@
           · <a href="for-responders.html" data-i18n="nav_resp">For responders</a>
           · <a href="for-authorities.html" data-i18n="nav_auth">For authorities</a>
           · <a href="analog.html" data-i18n="nav_analog">No smartphone</a>
-          · <a href="https://foodallo.github.io/foodallo-beta-system/" data-i18n="footer_sys">FoodAllo – Beta System</a>
+          · <a class="footer-sys" href="https://foodallo.github.io/foodallo-beta-system/" data-i18n="footer_sys">FoodAllo – Beta System</a>
           · <a href="eliminationsmaschine.html" data-i18n="nav_elim">Why other paths fail</a>
           · <a href="#organisations" data-i18n="nav_org">For organisations</a>
           · <a href="#about" data-i18n="about_kicker">About</a>
@@ -689,9 +722,18 @@
           · <a href="https://foodallo.com" rel="noopener">foodallo.com</a>
         </span>
       </div>
-      <div class="legal-box">
-        <strong><span data-i18n="legal_h">Legal notice</span></strong><br />
-        <span data-i18n="legal_b">FoodAllo · public interest · open concept · contact via foodallo.com</span>
+      <div class="legal-box" id="impressum">
+        <strong><span data-i18n="legal_h">Legal notice</span></strong>
+        <address>
+          FoodAllo - Food-Nonfood Allocation<br />
+          David Wieland<br />
+          04654 Frohburg<br />
+          <a href="mailto:davidwieland@foodallo.com">davidwieland@foodallo.com</a><br />
+          <a href="tel:+491734887094">+49 173 488 70 94</a><br />
+          X - <a href="https://x.com/food_allo" rel="noopener">@food_allo</a><br />
+          YouTube - <a href="https://www.youtube.com/@FoodAllo" rel="noopener">@FoodAllo</a>
+        </address>
+        <p class="impressum-notes" data-i18n="legal_notes">Private project page. The content is conceptual and for testing. The FoodAllo Beta System uses fictional data. No warranty is given for accuracy or completeness. Liability for external links rests with the respective operators. This page is not legal advice and not an official offer. Copyright: FoodAllo.</p>
       </div>
     </div>
   </footer>
@@ -771,6 +813,7 @@
     "footer_line": "Public interest · open concept · professional implementation",
     "legal_h": "Legal notice",
     "legal_b": "FoodAllo · public interest · open concept · contact via foodallo.com",
+    "legal_notes": "Private project page. The content is conceptual and for testing. The FoodAllo Beta System uses fictional data. No warranty is given for accuracy or completeness. Liability for external links rests with the respective operators. This page is not legal advice and not an official offer. Copyright: FoodAllo.",
     "about_kicker": "About",
     "about_h2": "Who is behind FoodAllo",
     "about_p1": "FoodAllo was initiated by David Wieland, a practitioner with about 20 years of hands-on experience in the fire service and in disaster and civil protection. It grew out of a simple question from the field: who gets what, fairly, when shops can no longer supply everyone?",
@@ -874,8 +917,9 @@
     "aid_box": "FoodAllo ergänzt Hilfe, ersetzt sie nicht — eine Zuteilungsschicht, keine Lieferkette.",
     "footer_product": "FoodAllo · Zuteilung von Lebensmitteln und Non-Food",
     "footer_line": "Gemeinwohl · offenes Konzept · professionelle Umsetzung",
-    "legal_h": "Impressum / Hinweis",
+    "legal_h": "Impressum",
     "legal_b": "FoodAllo · Gemeinwohl · offenes Konzept · Kontakt über foodallo.com",
+    "legal_notes": "Private Projektseite. Die Inhalte haben Konzept- und Testcharakter. Das FoodAllo Beta System verwendet fiktive Daten. Es wird keine Gewähr für Richtigkeit und Vollständigkeit übernommen. Die Haftung für Inhalte externer Links liegt bei den jeweiligen Anbietern. Diese Seite stellt keine Rechtsberatung und kein amtliches Angebot dar. Urheberrecht: FoodAllo.",
     "about_kicker": "Über FoodAllo",
     "about_h2": "Wer hinter FoodAllo steht",
     "about_p1": "FoodAllo wurde von David Wieland initiiert, einem Praktiker mit rund 20 Jahren Erfahrung in der Feuerwehr sowie im Katastrophen- und Bevölkerungsschutz. Es entstand aus einer einfachen Frage aus der Praxis: Wer bekommt was, fair, wenn die Geschäfte nicht mehr alle versorgen können?",
@@ -981,6 +1025,7 @@
     "footer_line": "Bien commun · concept ouvert · mise en œuvre professionnelle",
     "legal_h": "Mention légale",
     "legal_b": "FoodAllo · bien commun · concept ouvert · contact via foodallo.com",
+    "legal_notes": "Page de projet privée. Les contenus ont un caractère conceptuel et de test. Le FoodAllo Beta System utilise des données fictives. Aucune garantie n’est donnée quant à l’exactitude ou l’exhaustivité. La responsabilité des liens externes incombe à leurs opérateurs. Cette page ne constitue pas un conseil juridique ni une offre officielle. Droit d’auteur : FoodAllo.",
     "about_kicker": "À propos",
     "about_h2": "Qui est derrière FoodAllo",
     "about_p1": "FoodAllo a été initié par David Wieland, un praticien fort d’environ 20 ans d’expérience de terrain chez les sapeurs-pompiers et dans la protection civile et la gestion des catastrophes. Le projet est né d’une question simple venue du terrain : qui reçoit quoi, équitablement, quand les magasins ne peuvent plus approvisionner tout le monde ?",
@@ -1086,6 +1131,7 @@
     "footer_line": "Bien común · concepto abierto · implementación profesional",
     "legal_h": "Aviso legal",
     "legal_b": "FoodAllo · bien común · concepto abierto · contacto vía foodallo.com",
+    "legal_notes": "Página de un proyecto privado. Los contenidos tienen carácter conceptual y de prueba. El FoodAllo Beta System utiliza datos ficticios. No se garantiza la exactitud ni la integridad. La responsabilidad de los enlaces externos recae en sus respectivos operadores. Esta página no constituye asesoramiento jurídico ni una oferta oficial. Derechos de autor: FoodAllo.",
     "about_kicker": "Acerca de",
     "about_h2": "Quién está detrás de FoodAllo",
     "about_p1": "FoodAllo fue iniciado por David Wieland, un profesional con unos 20 años de experiencia práctica en el cuerpo de bomberos y en protección civil y gestión de desastres. Nació de una pregunta sencilla surgida del terreno: ¿quién recibe qué, de forma justa, cuando las tiendas ya no pueden abastecer a todos?",
@@ -1191,6 +1237,7 @@
     "footer_line": "Суспільне благо · відкрита концепція · професійне впровадження",
     "legal_h": "Правова примітка",
     "legal_b": "FoodAllo · суспільне благо · відкрита концепція · контакт через foodallo.com",
+    "legal_notes": "Приватна сторінка проєкту. Зміст має концептуальний і тестовий характер. FoodAllo Beta System використовує вигадані дані. Точність і повнота не гарантуються. Відповідальність за зовнішні посилання несе відповідний оператор. Ця сторінка не є юридичною консультацією і не є офіційною пропозицією. Авторське право: FoodAllo.",
     "about_kicker": "Про проєкт",
     "about_h2": "Хто стоїть за FoodAllo",
     "about_p1": "FoodAllo започаткував David Wieland — практик із приблизно 20-річним досвідом роботи в пожежній охороні та у сфері захисту від катастроф і цивільного захисту. Проєкт виріс із простого запитання з практики: хто що отримує — справедливо, — коли магазини вже не можуть забезпечити всіх?",
