@@ -20,7 +20,7 @@ FoodAllo ist eine **Allokationsschicht** zwischen verfügbarer Hilfe und Mensche
 | Lagebild | Cluster, IPC, nationale Systeme | Überblick über Schwere und Gebiete | Operative Zuteilung an Haushalte/Anspruch |
 | Allokation | oft improvisiert (Listen, Schalter, First-come) | schnell startbar | Ellenbogen, Opaque Rules, Ausschluss ohne Smartphone |
 
-FoodAllo adressiert **nur die Allokationszelle** — und nur als Konzept/Gemeinwohl-Baustein, nicht als beauftragtes Produktivsystem.
+FoodAllo adressiert **nur die Allokationszelle** — und nur als Konzept/Gemeinwohl-Baustein, nicht als Produktivsystem einer Behörde.
 
 ---
 
