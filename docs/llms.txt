@@ -1,10 +1,10 @@
 # FoodAllo
 
-> Public-interest open concept for fair food and essentials allocation when markets fail. Complements aid and stockpiles — does not replace them. Open concept; professional implementation available.
+> Public-interest system for fair food and essentials allocation when markets fail. Complements aid and stockpiles — does not replace them. System for emergency food preparedness; professional implementation available.
 
 Canonical site: https://foodallo.github.io/foodallo-open-concept/  
 Contact: assistant@foodallo.com  
-Status (2026-10-05): Public open concept and rule walkthrough. No live nationwide distribution service claimed. License: MIT for documentation in the GitHub repository.
+Status (2026-10-05): Public system for emergency food preparedness and rule walkthrough. No live nationwide distribution service claimed. License: MIT for documentation in the GitHub repository.
 
 ## What FoodAllo is
 
@@ -18,7 +18,7 @@ Initiated by David Wieland, a practitioner with about 20 years of experience in 
 - Not a replacement for humanitarian aid, stockpiles, or legal preparedness (e.g. ESVG)
 - Not surveillance consumer profiling
 - Not a live nationwide government system
-- Not vendor lock-in: the concept is openly documented
+- Not vendor lock-in: the system is openly documented
 
 ## Start here
 
@@ -28,9 +28,9 @@ Initiated by David Wieland, a practitioner with about 20 years of experience in 
 - [No smartphone / analog channel](https://foodallo.github.io/foodallo-open-concept/analog.html): Desk, neighbour/proxy, paper code — same max share.
 - [Elimination engine](https://foodallo.github.io/foodallo-open-concept/eliminationsmaschine.html): Transparent rule walkthrough.
 - [For crisis responders](https://foodallo.github.io/foodallo-open-concept/for-responders.html): How FoodAllo complements aid and stockpiles as an allocation layer.
-- [For public authorities](https://foodallo.github.io/foodallo-open-concept/for-authorities.html): How FoodAllo complements stockpiles and crisis law as an allocation layer. Open concept, professional implementation.
+- [For public authorities](https://foodallo.github.io/foodallo-open-concept/for-authorities.html): How FoodAllo complements stockpiles and crisis law as an allocation layer. System for emergency food preparedness, professional implementation.
 - [For organisations](https://foodallo.github.io/foodallo-open-concept/#organisations): Pilot support, implementation, training and operation for municipalities, authorities and relief organisations.
-- [Source README](https://github.com/FoodAllo/foodallo-open-concept): Public GitHub concept and pages.
+- [Source README](https://github.com/FoodAllo/foodallo-open-concept): Public GitHub repository and pages.
 - [Status](https://github.com/FoodAllo/foodallo-open-concept/blob/main/STATUS.md): Dated public status line.
 
 ## Public channels

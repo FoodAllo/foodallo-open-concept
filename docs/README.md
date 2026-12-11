@@ -1,6 +1,6 @@
 # FoodAllo — GitHub Pages
 
-Public site for the FoodAllo open concept: fair allocation of food and essentials when markets fail. Public interest · open concept · professional implementation.
+Public site for the FoodAllo system for emergency food preparedness: fair allocation of food and essentials when markets fail. Public interest · system for emergency food preparedness · professional implementation.
 
 | Page | File |
 |------|------|

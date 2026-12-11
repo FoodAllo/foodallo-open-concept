@@ -1,6 +1,6 @@
 # Humanitäre Anschluss-Logik — FoodAllo ergänzt Aid, ersetzt sie nicht
 
-**1 Seite · Konzept · Stand 2026-09-04 · Gemeinwohl · projekt-first · kein Klarname · lokal, kein Outreach**
+**1 Seite · Systembeschreibung · Stand 2026-09-04 · Gemeinwohl · projekt-first · kein Klarname · lokal, kein Outreach**
 
 ---
 
@@ -20,7 +20,7 @@ FoodAllo ist eine **Allokationsschicht** zwischen verfügbarer Hilfe und Mensche
 | Lagebild | Cluster, IPC, nationale Systeme | Überblick über Schwere und Gebiete | Operative Zuteilung an Haushalte/Anspruch |
 | Allokation | oft improvisiert (Listen, Schalter, First-come) | schnell startbar | Ellenbogen, Opaque Rules, Ausschluss ohne Smartphone |
 
-FoodAllo adressiert **nur die Allokationszelle** — und nur als Konzept/Gemeinwohl-Baustein, nicht als Produktivsystem einer Behörde.
+FoodAllo adressiert **nur die Allokationszelle** — und nur als Gemeinwohl-Baustein, nicht als Produktivsystem einer Behörde.
 
 ---
 
@@ -57,7 +57,7 @@ FoodAllo adressiert **nur die Allokationszelle** — und nur als Konzept/Gemeinw
 
 > *FoodAllo ergänzt humanitäre und staatliche Versorgung um eine faire, prüfbare Allokationslogik — Bedarf melden, gerecht zuteilen — und ersetzt weder Lieferketten noch Mandate.*
 
-Demo (Konzept): https://foodallo-food-nonfood-allocation.grok.me/
+Demo: https://foodallo-food-nonfood-allocation.grok.me/
 
 ---
 

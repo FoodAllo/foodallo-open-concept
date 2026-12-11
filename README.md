@@ -1,10 +1,10 @@
 # FoodAllo — Fair allocation of food and essentials
 
-**FoodAllo** is a public-interest **open concept** for fair food and essential non-food allocation when markets fail. People report needs; transparent rules decide who gets what — need, not influence.
+**FoodAllo** is a public-interest **system for emergency food preparedness**: fair allocation of food and essential non-food when markets fail. People report needs; transparent rules decide who gets what — need, not influence.
 
 FoodAllo complements existing aid and public emergency stockpiles. It does not replace them. It answers the missing question: *who gets what when*.
 
-**Open concept, professional implementation.** The concept and public rule walkthrough are openly documented. FoodAllo provides pilot support, implementation, training and operation for municipalities, authorities and relief organisations.
+**System for emergency food preparedness, professional implementation.** The system and public rule walkthrough are openly documented. FoodAllo provides pilot support, implementation, training and operation for municipalities, authorities and relief organisations.
 
 ## How it works (short)
 
@@ -45,7 +45,7 @@ Stockpiles and logistics say what exists and where. Crisis law (for example Germ
 
 ## Status
 
-**2026-10-05.** Public open concept and rule walkthrough. Concept documented for review; professional implementation available on request. No live nationwide distribution service is claimed.
+**2026-10-05.** Public system for emergency food preparedness and rule walkthrough. System documented for review; professional implementation available on request. No live nationwide distribution service is claimed.
 
 See [STATUS.md](./STATUS.md).
 
@@ -60,4 +60,4 @@ See [STATUS.md](./STATUS.md).
 
 Documentation and site text in this repository are under the [MIT License](./LICENSE).
 
-The **open concept** is documented for public understanding and reuse. **Professional implementation, training and operation** are provided by FoodAllo.
+The **system for emergency food preparedness** is documented for public understanding and reuse. **Professional implementation, training and operation** are provided by FoodAllo.

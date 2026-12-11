@@ -1,6 +1,6 @@
 # Allokationsregeln v1 — FoodAllo (Diskussionsstand)
 
-**Status:** Konzept / v1 — konkret genug für Entwickler:in und Behörden-Fachgespräch  
+**Status:** Systembeschreibung / v1 — konkret genug für Entwickler:in und Behörden-Fachgespräch  
 **Stand:** 4. September 2026 · projekt-first · keine Beauftragung  
 **Abgeleitet aus:** `landing-mock/demo.html` · `Spec_Landing_Hero_GastDemo.md` · `Pilot_Steckbrief_1_Region.md` · `github-concept/README.md` · `Datenschutz_Konzeptskizze_ENV.md`  
 **Geltung:** Illustrative Pilotskizze und Regelkern. Zahlen in der Demo sind **Szenario**, keine gesetzlichen Caps.

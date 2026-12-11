@@ -7,7 +7,7 @@
 
 ## What FoodAllo is
 
-FoodAllo is a public-interest open concept for fair allocation of food and life-essential non-food when markets fail. Households report needs; published rules decide shares (vulnerable-first, household caps). Multi-channel access includes desk, proxy and paper codes for people without smartphones.
+FoodAllo is a public-interest system for emergency food preparedness for fair allocation of food and life-essential non-food when markets fail. Households report needs; published rules decide shares (vulnerable-first, household caps). Multi-channel access includes desk, proxy and paper codes for people without smartphones.
 
 It complements humanitarian aid, public stockpiles and crisis law (e.g. Germanyâ€™s ESVG). It does not replace them. It addresses the missing *who gets what when* layer.
 
@@ -26,7 +26,7 @@ It complements humanitarian aid, public stockpiles and crisis law (e.g. Germanyâ
 
 ## Professional implementation
 
-The concept is openly documented. FoodAllo offers pilot support, implementation, training and operation for municipalities, authorities and relief organisations.
+The system is openly documented. FoodAllo offers pilot support, implementation, training and operation for municipalities, authorities and relief organisations.
 
 ## Who is behind it
 
@@ -40,5 +40,5 @@ Only stock levels are public. Storage locations and who receives what are not pu
 
 | Date | Note |
 |------|------|
-| 2026-10-05 | Professional polish: clearer status, open-concept / professional-implementation framing, organisations contact, credibility fixes for public pages and README. Branch `professional-polish` (pending merge). |
+| 2026-10-05 | Professional polish: clearer status, system / professional-implementation framing, organisations contact, credibility fixes for public pages and README. Branch `professional-polish` (pending merge). |
 | 2026-11-04 | Reduced transparency: only stock levels public; no storage locations, no recipient visibility (security and data protection). |
