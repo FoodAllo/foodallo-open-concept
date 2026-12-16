@@ -605,9 +605,9 @@
         · <a href="videos/FoodAllo_ZH.mp4">中文</a>
         · <a href="videos/FoodAllo_HI.mp4">हिन्दी</a>
       </p>
-      <h3 id="video2-h" class="video2-h"><span data-i18n="video2_h">Short video (in German): FoodAllo in 75 seconds</span></h3>
-      <video id="project-video-2" controls preload="none" playsinline poster="videos/foodallo-erklaervideo-2.jpg" width="1920" height="1080">
-        <source src="videos/foodallo-erklaervideo-2.mp4" type="video/mp4" />
+      <h3 id="video2-h" class="video2-h"><span data-i18n="video2_h">Short video: FoodAllo in 75 seconds</span></h3>
+      <video id="project-video-2" controls preload="none" playsinline poster="videos/foodallo-erklaervideo-2-en.jpg" width="1920" height="1080">
+        <source src="videos/foodallo-erklaervideo-2-en.mp4" type="video/mp4" />
       </video>
     </div>
   </section>
@@ -836,7 +836,7 @@
     "status_line": "Status · 2026-10-05: Public system for emergency food preparedness and rule walkthrough. System documented; professional implementation available on request. No live nationwide service claimed.",
     "nav_org": "For organisations",
     "video_h": "Project video",
-    "video2_h": "Short video (in German): FoodAllo in 75 seconds",
+    "video2_h": "Short video: FoodAllo in 75 seconds",
     "nav_sys": "The system",
     "sys_kicker": "The system",
     "sys_h2": "One rule — on the phone, at the shop counter, on paper",
@@ -1050,7 +1050,7 @@
     "status_line": "État · 2026-10-05 : Système public de préparation alimentaire d’urgence et parcours de règles. Système documenté ; mise en œuvre professionnelle sur demande. Aucun service national en production n’est revendiqué.",
     "nav_org": "Pour les organisations",
     "video_h": "Présentation vidéo",
-    "video2_h": "Vidéo courte (en allemand) : FoodAllo en 75 secondes",
+    "video2_h": "Vidéo courte (en anglais) : FoodAllo en 75 secondes",
     "nav_sys": "The system",
     "sys_kicker": "The system",
     "sys_h2": "One rule — on the phone, at the shop counter, on paper",
@@ -1157,7 +1157,7 @@
     "status_line": "Estado · 2026-10-05: Sistema público de preparación alimentaria de emergencia y recorrido de reglas. Sistema documentado; implementación profesional bajo petición. No se reivindica un servicio nacional en producción.",
     "nav_org": "Para organizaciones",
     "video_h": "Vídeo de presentación",
-    "video2_h": "Vídeo corto (en alemán): FoodAllo en 75 segundos",
+    "video2_h": "Vídeo corto (en inglés): FoodAllo en 75 segundos",
     "nav_sys": "The system",
     "sys_kicker": "The system",
     "sys_h2": "One rule — on the phone, at the shop counter, on paper",
@@ -1264,7 +1264,7 @@
     "status_line": "Статус · 2026-10-05: Публічна система продовольчої готовності до надзвичайних ситуацій та проходження правил. Систему задокументовано; професійне впровадження — за запитом. Загальнонаціональну живу службу не заявлено.",
     "nav_org": "Для організацій",
     "video_h": "Відео про проєкт",
-    "video2_h": "Коротке відео (німецькою): FoodAllo за 75 секунд",
+    "video2_h": "Коротке відео (англійською): FoodAllo за 75 секунд",
     "nav_sys": "The system",
     "sys_kicker": "The system",
     "sys_h2": "One rule — on the phone, at the shop counter, on paper",
@@ -1321,6 +1321,18 @@
       if (curSrc !== nextSrc) {
         if (srcEl) srcEl.setAttribute("src", nextSrc);
         v.load();
+      }
+    }
+    // Second video below the project video: German page -> German version, all other languages -> English version
+    var v2 = document.getElementById("project-video-2");
+    if (v2) {
+      var code2 = cur === "de" ? "de" : "en";
+      var src2 = "videos/foodallo-erklaervideo-2-" + code2 + ".mp4";
+      var srcEl2 = v2.querySelector("source");
+      v2.setAttribute("poster", "videos/foodallo-erklaervideo-2-" + code2 + ".jpg");
+      if (!srcEl2 || srcEl2.getAttribute("src") !== src2) {
+        if (srcEl2) srcEl2.setAttribute("src", src2);
+        v2.load();
       }
     }
   }
