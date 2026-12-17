@@ -552,13 +552,13 @@
             </div>
             <div class="row">
               <span data-i18n="row_a">Household A · 2 adults + infant</span>
-              <span>4.2 kg</span>
-              <span>4.2 kg</span>
+              <span data-dez="4.2 kg">4.2 kg</span>
+              <span data-dez="4.2 kg">4.2 kg</span>
             </div>
             <div class="row">
               <span data-i18n="row_b">Household B · hoarding request</span>
               <span>25 kg</span>
-              <span>4.0 kg</span>
+              <span data-dez="4.0 kg">4.0 kg</span>
             </div>
           </div>
           <p class="note" style="margin-top:.75rem;padding:.65rem .8rem;border-radius:.45rem;background:#f0f5e6;border:1px solid #c5d4a8;color:#3f6212;font-size:.88rem" data-i18n="clarity">With rules: B gets 4 kg instead of 25 kg — A with infant keeps flour and formula. Without rules: B takes 18 kg, warehouse empty, A: 0 kg.</p>
@@ -1299,6 +1299,10 @@
       history.replaceState(null, "", url);
     } catch (e) {}
     document.body.setAttribute("data-lang", cur);
+    document.querySelectorAll("[data-dez]").forEach(function (el) {
+      var raw = el.getAttribute("data-dez");
+      el.textContent = cur === "de" ? raw.replace(".", ",") : raw;
+    });
     document.documentElement.lang = cur === "uk" ? "uk" : cur;
     document.title = t("title");
     var md = document.querySelector('meta[name="description"]');

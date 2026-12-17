@@ -355,7 +355,7 @@
     "call_fair_markt": "Ergebnis (Markt gestört): Preis zählt nicht. B wollte 25 kg Mehl — Höchstanteil: 4 kg. Das Lager sagt nur, was da ist; die Regel entscheidet, wer es bekommt. A mit Säugling behält Mehl und Nahrung. Ohne Smartphone: gleiche Regeln.",
     "call_first_knapp": "Ergebnis: B nimmt 18 kg Mehl, Lager leer. A mit Säugling: 0 kg Mehl.",
     "call_first_markt": "Ergebnis (ohne faire Regel): Ohne Preis und ohne Höchstanteil siegt Tempo: B nimmt {n} kg Mehl aus dem Lager. A mit Säugling: 0 kg Mehl — Lager allein ist noch keine gerechte Zuteilung.",
-    "left_word": "rest",
+    "left_word": "Rest",
     "title_knapp": "FoodAllo — Knappe Woche",
     "title_markt": "FoodAllo — Markt gestört",
     "items": {
@@ -730,11 +730,17 @@
   function fmt(n, unit) {
     if (n == null || isNaN(n)) return "—";
     var s = Math.abs(n - Math.round(n)) < 0.05 ? String(Math.round(n)) : n.toFixed(1);
+    if (curLang === "de") s = s.replace(".", ",");
     var abs = Math.abs(Math.round(n * 10) / 10);
     if (abs === 1) {
       if (unit === "kits") unit = "kit";
       else if (unit === "tins") unit = "tin";
       else if (unit === "packs") unit = "pack";
+    }
+    if (curLang === "de") {
+      if (unit === "kits" || unit === "kit") unit = abs === 1 ? "Paket" : "Pakete";
+      else if (unit === "tins" || unit === "tin") unit = abs === 1 ? "Dose" : "Dosen";
+      else if (unit === "packs" || unit === "pack") unit = abs === 1 ? "Packung" : "Packungen";
     }
     return s + " " + unit;
   }
