@@ -70,6 +70,13 @@
       background: var(--olive); color: #f4f7ec; text-decoration: none; font-weight: 600; font-size: .9rem; }
     .cta:hover { background: var(--olive-deep); }
     :focus-visible { outline: 2px solid var(--olive); outline-offset: 2px; }
+    /* Try FoodAllo im Menü hervorgehoben (CEO 17.12. 21:31) */
+    .nav a.nav-try {
+      font-weight: 700; color: var(--ink); text-decoration: none;
+      border: 1.5px solid var(--primary); border-radius: 999px;
+      padding: .25rem .7rem; background: rgba(232,148,58,.14); white-space: nowrap;
+    }
+    .nav a.nav-try:hover, .nav a.nav-try:focus-visible { background: var(--primary); color: #1a1208; }
   </style>
 </head>
 <body data-lang="en">
@@ -79,7 +86,7 @@
       <a class="brand" href="index.html"><img class="logo-img" src="logo-header.png" alt="FoodAllo" width="156" height="48" /></a>
       <nav class="nav" aria-label="Navigation">
         <a href="index.html" data-i18n="nav_start">Home</a>
-        <a href="demo.html?preset=markt" data-i18n="nav_demo">Try FoodAllo</a>
+        <a class="nav-try" href="https://demo.foodallo.com/" data-i18n="nav_demo">Try FoodAllo</a>
         <a href="index.html#how" data-i18n="nav_why">How it works</a>
         <a href="eliminationsmaschine.html" data-i18n="nav_elim">Why other paths fail</a>
         <div class="lang" role="group" aria-label="Language">
@@ -102,7 +109,7 @@
         <li><strong data-i18n="s2_t">Neighbour / proxy</strong> — <span data-i18n="s2_b">A trusted person picks up for you. Same card — no second quota.</span></li>
         <li><strong data-i18n="s3_t">Paper code</strong> — <span data-i18n="s3_b">You get a short code on paper. One-time use, short validity — then pickup like at the desk.</span></li>
       </ol>
-      <a class="cta" href="demo.html?preset=markt" data-i18n="cta">Try FoodAllo — fair vs first come</a>
+      <a class="cta" href="https://demo.foodallo.com/" data-i18n="cta">Try FoodAllo — fair vs first come</a>
       <p class="note" data-i18n="note">Public interest · System for emergency food preparedness · Same rules on every channel · Only stock levels are public. Where stock is kept and who receives what are not published — for security and data protection. Recipient data stays internal at the distribution point.</p>
     </main>
   </div>
