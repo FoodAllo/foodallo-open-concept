@@ -5,8 +5,7 @@ Public site for the FoodAllo system for emergency food preparedness: fair alloca
 | Page | File |
 |------|------|
 | Landing | [index.html](./index.html) |
-| Market disrupted | [demo.html?preset=markt](./demo.html?preset=markt) |
-| Shortage week | [demo.html](./demo.html) |
+| Interactive demo | [demo.foodallo.com](https://demo.foodallo.com/) |
 | No smartphone | [analog.html](./analog.html) |
 | Elimination engine | [eliminationsmaschine.html](./eliminationsmaschine.html) |
 | For crisis responders | [for-responders.html](./for-responders.html) |
